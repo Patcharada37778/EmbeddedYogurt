@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Home — Visitors</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body data-current="visitors">
+  <nav class="app-nav">
+    <a href="home.html" class="nav-item" data-page="home">
+      <span class="nav-ico" aria-hidden="true">🏠</span><span class="nav-txt">Home</span>
+    </a>
+    <a href="visitors.html" class="nav-item" data-page="visitors">
+      <span class="nav-ico" aria-hidden="true">👥</span><span class="nav-txt">Visitors</span>
+    </a>
+    <a href="notifications.html" class="nav-item" data-page="notifications">
+      <span class="nav-ico" aria-hidden="true">🔔</span><span class="nav-txt">Notifications</span>
+    </a>
+  </nav>
+
+  <main class="container">
+    <section class="pane pane--visitors">
+      <h2 class="pane-title reveal">Visitors Detected</h2>
+      <div class="visit-list">
+        <article class="card visit-card reveal hover-float">
+          <header class="visit-header">
+            <div>
+              <p class="visit-date">24 Nov 2025</p>
+              <p class="visit-time">11.34 AM</p>
+            </div>
+          </header>
+          <div class="thumbs">
+            <div class="thumb hover-zoom"></div>
+            <div class="thumb hover-zoom"></div>
+            <div class="thumb hover-zoom"></div>
+          </div>
+        </article>
+
+        <article class="card visit-card reveal hover-float">
+          <header class="visit-header">
+            <div>
+              <p class="visit-date">24 Nov 2025</p>
+              <p class="visit-time">11.34 AM</p>
+            </div>
+          </header>
+          <div class="thumbs">
+            <div class="thumb hover-zoom"></div>
+            <div class="thumb hover-zoom"></div>
+            <div class="thumb hover-zoom"></div>
+          </div>
+        </article>
+
+        <article class="card visit-card reveal hover-float">
+          <header class="visit-header">
+            <div>
+              <p class="visit-date">24 Nov 2025</p>
+              <p class="visit-time">11.34 AM</p>
+            </div>
+          </header>
+          <div class="thumbs">
+            <div class="thumb hover-zoom"></div>
+            <div class="thumb hover-zoom"></div>
+            <div class="thumb hover-zoom"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

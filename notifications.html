@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Home — Notifications</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body data-current="notifications">
+  <nav class="app-nav">
+    <a href="home.html" class="nav-item" data-page="home">
+      <span class="nav-ico" aria-hidden="true">🏠</span><span class="nav-txt">Home</span>
+    </a>
+    <a href="visitors.html" class="nav-item" data-page="visitors">
+      <span class="nav-ico" aria-hidden="true">👥</span><span class="nav-txt">Visitors</span>
+    </a>
+    <a href="notifications.html" class="nav-item" data-page="notifications">
+      <span class="nav-ico" aria-hidden="true">🔔</span><span class="nav-txt">Notifications</span>
+    </a>
+  </nav>
+
+  <main class="container">
+    <section class="pane pane--notifications">
+      <h2 class="pane-title reveal">Notifications</h2>
+      <div class="notif-list">
+        <article class="card notif reveal hover-float">
+          <img class="icon anim-flicker" alt="Fire" src="./Resource/fire.svg" />
+          <div>
+            <p class="notif-title">Fire Alarm</p>
+            <p class="notif-sub">24 Nov 2025 | 11.34 AM</p>
+          </div>
+        </article>
+
+        <article class="card notif reveal hover-float">
+          <img class="icon anim-bob" alt="CO" src="./Resource/co.svg" />
+          <div>
+            <p class="notif-title">Carbon Monoxide Alarm</p>
+            <p class="notif-sub">24 Nov 2025 | 11.34 AM</p>
+          </div>
+        </article>
+
+        <article class="card notif reveal hover-float">
+          <img class="icon anim-pulse" alt="Smoke" src="./Resource/smoke.svg" />
+          <div>
+            <p class="notif-title">Smoke Alarm</p>
+            <p class="notif-sub">24 Nov 2025 | 11.34 AM</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
